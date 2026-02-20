@@ -1,27 +1,25 @@
+import React from "react";
+import { Routes, Route } from "react-router-dom";
 
-import './App.css'
-import Navbar from './components/Navbar'
-import Profile from './components/Profile'
-import { Route, Routes } from 'react-router-dom'
-import Skills from './components/Skills'
-import Contact from './components/Contact'
-import AboutMe from './components/AboutMe'
+import Navbar from "./components/Navbar";
+import AboutMe from "./components/AboutMe";
+import Skills from "./components/Skills";
+import Contact from "./components/Contact";
+import Hero from "./components/Hero";
 
-
-function App() {
-  
-
+const App = () => {
   return (
     <>
-      <Navbar/>
-      <Routes>
-      <Route path='/' element={<AboutMe/>}/>
-        <Route path='/skills' element={<Skills/>}/>
-       <Route path='/contact' element={<Contact/>}/>
-    </Routes>
-      
-    </>
-  )
-}
+      <Navbar />
+      <Hero/>
 
-export default App
+      {/* <Routes>
+        <Route path="/" element={<Hero />} />
+        <Route path="/skills" element={<Skills />} />
+        <Route path="/contact" element={<Contact />} />
+      </Routes> */}
+    </>
+  );
+};
+
+export default App;
